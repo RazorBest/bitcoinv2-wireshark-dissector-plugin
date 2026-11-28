@@ -16,6 +16,10 @@ option(
 )
 
 if(NOT WIRESHARK_CMAKE_PACKAGE_SEARCH_PATH STREQUAL "")
+    # Why can't we use find_package or set Wireshark_DIR here?
+    # Because wireshark changed throught time here it installs its CMake package.
+    # Even if you specify the install directory, it's not enough.
+    # CMake doesn't do recursive directory searches of packages, so we do it ourselves.
     include("${CMAKE_SOURCE_DIR}/cmake/SearchWiresharkPackageRecursively.cmake")
     search_wireshark_package_recursively("${WIRESHARK_CMAKE_PACKAGE_SEARCH_PATH}")
 else()
