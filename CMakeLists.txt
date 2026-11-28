@@ -50,11 +50,12 @@ else()
 endif()
 
 if(MSVC)
-    target_compile_options(bitcoinv2 PRIVATE /we4013)
+    # Treats undefined functions as an error
+    target_compile_options(${PROJECT_NAME} PRIVATE /we4013)
 else()
     target_link_options(${PROJECT_NAME} PRIVATE -Wl,--no-undefined)
     target_compile_options(
-        bitcoinv2
+        ${PROJECT_NAME}
         PRIVATE -Werror=implicit-function-declaration
     )
 endif()
