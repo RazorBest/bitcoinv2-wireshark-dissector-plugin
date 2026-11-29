@@ -1,3 +1,11 @@
+# Copyright (C) 2026 Razor
+#
+# SPDX-License-Identifier: GPL-2.0-only
+#
+# This file is part of bitcoinv2-wireshark-dissection-plugin.
+# This program is distributed under the GNU General Public License
+# version 2. See the LICENSE file for details.
+
 cmake_minimum_required(VERSION 3.31)
 project(bitcoinv2 VERSION 0.0.1 LANGUAGES C)
 include(GNUInstallDirs)
