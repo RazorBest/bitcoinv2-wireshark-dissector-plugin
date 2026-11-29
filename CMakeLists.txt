@@ -77,9 +77,6 @@ if(CMAKE_INSTALL_PREFIX_INITIALIZED_TO_DEFAULT)
     )
 endif()
 
-include_directories(${Wireshark_INCLUDE_DIR})
-link_directories(${Wireshark_LIB_DIR})
-
 # Passed as a macro variable accessible by source files
 target_compile_definitions(
     ${PROJECT_NAME}
