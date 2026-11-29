@@ -29,7 +29,7 @@ jobs:
         run: |
           set -euo pipefail
           run_id=$(gh run list --repo "$GITHUB_REPOSITORY" \
-            --workflow ci.yml --event pull_request --branch main \
+            --workflow ci.yml --event push --branch main \
             --commit "$GITHUB_SHA" --status success \
             --json databaseId --jq '.[0].databaseId // empty')
           [ -n "$run_id" ] || { echo "No successful push-to-main CI run for $GITHUB_SHA"; exit 1; }
