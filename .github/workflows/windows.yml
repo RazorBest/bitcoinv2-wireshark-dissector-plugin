@@ -158,5 +158,5 @@ jobs:
       - name: Upload compiled file
         uses: actions/upload-artifact@v7
         with:
-           name: binary-windows-${{ runner.arch }}-wireshark-${{ env.WIRESHARK_BRANCH }}
+           name: release-windows-${{ runner.arch }}-wireshark-${{ env.WIRESHARK_BRANCH }}
            path: install/release/lib/bitcoinv2.dll

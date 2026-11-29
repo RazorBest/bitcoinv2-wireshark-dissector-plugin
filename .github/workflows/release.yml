@@ -39,7 +39,7 @@ jobs:
         with:
           run-id: ${{ steps.ci.outputs.run_id }}
           github-token: ${{ github.token }}
-          pattern: binary-*
+          pattern: release-*
           path: artifacts
 
       - name: Package and checksum
@@ -47,9 +47,9 @@ jobs:
           set -euo pipefail
           mkdir dist
           tag="${GITHUB_REF_NAME//\//-}"
-          for dir in artifacts/binary-*/; do
-            # Expects the binary name to be 'binary-<os>-<architecture>-wireshark-<wireshark-branch>'
-            # e.g. binary-linux-X64-wireshark-release-4.6
+          for dir in artifacts/release-*/; do
+            # Expects the binary name to be 'release-<os>-<architecture>-wireshark-<wireshark-branch>'
+            # e.g. release-linux-X64-wireshark-release-4.6
             name=$(basename "$dir")
             IFS=- read -r _ os arch _ <<< "$name"
             case "$arch" in

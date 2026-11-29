@@ -128,5 +128,5 @@ jobs:
       - name: Upload compiled file
         uses: actions/upload-artifact@v7
         with:
-          name: binary-linux-${{ runner.arch }}-wireshark-${{ env.WIRESHARK_BRANCH }}
+          name: release-linux-${{ runner.arch }}-wireshark-${{ env.WIRESHARK_BRANCH }}
           path: install/release/lib/bitcoinv2.so
