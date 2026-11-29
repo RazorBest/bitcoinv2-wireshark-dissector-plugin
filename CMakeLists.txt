@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.16)
+cmake_minimum_required(VERSION 3.31)
 project(bitcoinv2 VERSION 0.0.1 LANGUAGES C)
 include(GNUInstallDirs)
 
