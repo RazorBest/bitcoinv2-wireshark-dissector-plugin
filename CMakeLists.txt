@@ -38,7 +38,7 @@ add_library(${PROJECT_NAME} MODULE ${SOURCES})
 set_target_properties(
     ${PROJECT_NAME}
     PROPERTIES
-        VERSION ${PROJECT_VERSION}}
+        VERSION ${PROJECT_VERSION}
         PREFIX ""
         DEFINE_SYMBOL ""
         C_VISIBILITY_PRESET hidden
