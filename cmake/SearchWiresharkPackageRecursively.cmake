@@ -1,3 +1,11 @@
+# Copyright (C) 2026 Razor
+#
+# SPDX-License-Identifier: GPL-2.0-only
+#
+# This file is part of bitcoinv2-wireshark-dissection-plugin.
+# This program is distributed under the GNU General Public License
+# version 2. See the LICENSE file for details.
+
 # Given SEARCH_PATH, recursively searches for the wireshark cmake package
 macro(search_wireshark_package_recursively SEARCH_PATH)
     file(

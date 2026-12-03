@@ -1,3 +1,11 @@
+# Copyright (C) 2026 Razor
+#
+# SPDX-License-Identifier: GPL-2.0-only
+#
+# This file is part of bitcoinv2-wireshark-dissection-plugin.
+# This program is distributed under the GNU General Public License
+# version 2. See the LICENSE file for details.
+
 cmake_minimum_required(VERSION 3.31)
 project(bitcoinv2 VERSION 0.0.1 LANGUAGES C)
 include(GNUInstallDirs)
@@ -38,7 +46,7 @@ add_library(${PROJECT_NAME} MODULE ${SOURCES})
 set_target_properties(
     ${PROJECT_NAME}
     PROPERTIES
-        VERSION ${PROJECT_VERSION}}
+        VERSION ${PROJECT_VERSION}
         PREFIX ""
         DEFINE_SYMBOL ""
         C_VISIBILITY_PRESET hidden
@@ -76,9 +84,6 @@ if(CMAKE_INSTALL_PREFIX_INITIALIZED_TO_DEFAULT)
         FORCE
     )
 endif()
-
-include_directories(${Wireshark_INCLUDE_DIR})
-link_directories(${Wireshark_LIB_DIR})
 
 # Passed as a macro variable accessible by source files
 target_compile_definitions(
